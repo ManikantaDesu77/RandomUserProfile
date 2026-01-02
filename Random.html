@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random User Generator</title>
+
+    <link rel="stylesheet" href="Random.css">
+    <link rel="script.js" href="Random.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <section class="Random">
+
+        <div class="profile-top">
+            <img id="photo" class="img">
+
+            <div class="profile-info"><br>
+                <div>
+                    <span class="name" id="name">name</span>
+                </div>
+
+                <div><br>
+                    <span class="gender" id="gender">Gender</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="profile-bottom">
+            <div class="profile-info"><br>
+                <i class="fa-solid fa-message"></i>
+                <span id="email">Email</span>
+            </div>
+
+            <div class="profile-info"><br>
+                <i class="fa-solid fa-mobile"></i>
+                <span id="phone">Phone</span>
+            </div>
+
+            <div class="profile-info"><br>
+                <i class="fa-solid fa-location-dot"></i>
+                <span id="location">Country</span>
+            </div>
+        </div>
+
+        <div><br>
+            <button class="b1" onclick="getRandomUser()">Next Profile</button>
+        </div>
+
+
+    </section>
+
+
+    <script src="./Random.js"></script>
+
+
+</body>
+
+</html>
